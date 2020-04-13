@@ -49,11 +49,19 @@ _"Dia Diagram Editor es un software de dibujo gratuito de código abierto para W
 
 ![](https://cdn.discordapp.com/attachments/638160566149709824/699324468883095652/dfdsfsd.PNG)
 
-3- **Es Fácil de usar los menú son claros y accesibles, y al ser un programa ligero que no requiere grandes conocimientos**
+3- **Es Fácil de usar los menú son claros y accesibles, y al ser un programa ligero que no requiere de una computadora potente**
 
 ![](https://cdn.discordapp.com/attachments/638160566149709824/699343312141811823/Captura.PNG)
 
 
-4- **Permite realizar trabajos complejos y completos, mediante herramientas fácil de usar.**
+4- **Permite diseñar trabajos o tareas complejas y completas, mediante un programa que es fácil de usar.**
 
 ![](https://i.ytimg.com/vi/f-IeQbc2o5k/maxresdefault.jpg)
+
+
+## _Bibliografias_:
+https://www.filehorse.com/es/descargar-dia-diagram-editor/
+
+http://berritzegunenagusia.eus/eskola20/formacion/tutoriales/nivel1/mapas/modulos/es/content_1_20.html
+
+https://es.scribd.com/doc/44532113/Manual-Dia-v-0-97-1
